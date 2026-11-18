@@ -26,6 +26,8 @@
       --blue: #2563EB;
       --blue-bright: #3B82F6;
       --blue-soft: #EFF6FF;
+      --blue-tint: #EEF3FE;
+      --blue-tint-2: #E4EDFD;
       --green: #16A34A;
       --green-bright: #4ADE80;
       --green-soft: #DCFCE7;
@@ -214,13 +216,54 @@
     }
 
     /* ------------------------------------------------------------
-       HERO
+       HERO — light, animated, editorial
     ------------------------------------------------------------ */
     .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--paper) 62%, #F1F4FA 100%);
       padding: 112px 0 64px;
       border-bottom: 1px solid var(--rule);
     }
-    .hero-eyebrow { margin: 0 0 26px; color: var(--blue); }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 82% 8%, rgba(37,99,235,.13), transparent 42%),
+        radial-gradient(circle at 8% 88%, rgba(37,99,235,.08), transparent 46%);
+      animation: heroGlow 16s ease-in-out infinite alternate;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--blue), transparent);
+      opacity: .55;
+      animation: heroLine 8s ease-in-out infinite;
+    }
+    .hero .wrap { position: relative; z-index: 1; }
+
+    @keyframes heroGlow {
+      from { transform: translate3d(0,0,0) scale(1); opacity: .9; }
+      to   { transform: translate3d(-18px, 14px, 0) scale(1.06); opacity: 1; }
+    }
+    @keyframes heroLine {
+      0%, 100% { opacity: .25; }
+      50% { opacity: .8; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-eyebrow {
+      margin: 0 0 26px;
+      color: var(--blue);
+      animation: fadeUp .8s .05s ease both;
+    }
     .hero h1 {
       font-family: var(--serif);
       font-weight: 400;
@@ -229,6 +272,7 @@
       line-height: .96;
       letter-spacing: -.015em;
       max-width: 1180px;
+      animation: fadeUp .95s .12s ease both;
     }
     .hero h1 i { font-style: italic; color: var(--blue); }
     .hero-row {
@@ -243,6 +287,7 @@
       color: var(--ink-2);
       max-width: 50ch;
       margin: 0;
+      animation: fadeUp .95s .26s ease both;
     }
     .hero-links {
       display: flex;
@@ -251,6 +296,7 @@
       font-size: 15px;
       font-weight: 500;
       flex-wrap: wrap;
+      animation: fadeUp .95s .38s ease both;
     }
 
     .strip {
@@ -261,7 +307,17 @@
       grid-template-columns: repeat(4, 1fr);
       border-top: 1px solid var(--rule);
     }
-    .strip li { padding: 22px 24px 0 0; display: flex; flex-direction: column; gap: 4px; }
+    .strip li {
+      padding: 22px 24px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      animation: fadeUp .8s ease both;
+    }
+    .strip li:nth-child(1) { animation-delay: .50s; }
+    .strip li:nth-child(2) { animation-delay: .58s; }
+    .strip li:nth-child(3) { animation-delay: .66s; }
+    .strip li:nth-child(4) { animation-delay: .74s; }
     .strip li + li { border-left: 1px solid var(--rule); padding-left: 24px; }
     .strip .fig {
       font-family: var(--tight);
@@ -500,17 +556,19 @@
     .faq-a a { color: var(--blue); font-weight: 600; }
 
     /* ------------------------------------------------------------
-       CTA
+       CTA — light
     ------------------------------------------------------------ */
     .cta-section {
-      background: var(--navy-deep);
-      color: #fff;
+      background: linear-gradient(180deg, var(--paper-2) 0%, var(--blue-tint) 100%);
+      color: var(--ink);
       padding: 110px 0;
       text-align: center;
+      border-top: 1px solid var(--rule);
     }
-    .cta-section .eyebrow { color: var(--blue-bright); display: block; margin-bottom: 18px; }
-    .cta-section h2 { color: #fff; margin-bottom: 18px; }
-    .cta-section p { color: rgba(255,255,255,.65); max-width: 56ch; margin: 0 auto 40px; }
+    .cta-section .eyebrow { color: var(--blue); display: block; margin-bottom: 18px; }
+    .cta-section h2 { color: var(--ink); margin-bottom: 18px; }
+    .cta-section h2 i { font-style: italic; color: var(--blue); }
+    .cta-section p { color: var(--sub); max-width: 56ch; margin: 0 auto 40px; }
     .cta-actions {
       display: flex;
       justify-content: center;
@@ -522,7 +580,7 @@
       font-family: var(--mono);
       font-size: 10px;
       letter-spacing: .1em;
-      color: rgba(255,255,255,.4);
+      color: var(--mute);
       line-height: 1.6;
     }
 
@@ -884,7 +942,7 @@
     .funding-cta-box .fc-btn:hover { transform: translateY(-1px); }
 
     /* ------------------------------------------------------------
-       RESPONSIVE (comprehensive)
+       RESPONSIVE
     ------------------------------------------------------------ */
     @media (max-width: 1200px) {
       .showcase-grid { grid-template-columns: repeat(2, 1fr); }
@@ -953,6 +1011,12 @@
         scroll-behavior: auto !important;
       }
       html.js .reveal { opacity: 1; transform: none; }
+      .hero::before, .hero::after { animation: none; }
+      .hero-eyebrow, .hero h1, .hero p, .hero-links, .strip li {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
     }
   </style>
   <script>document.documentElement.classList.add('js');</script>
@@ -991,13 +1055,13 @@
 
   <main id="top">
 
-    <!-- HERO -->
+    <!-- HERO — light, animated -->
     <section class="hero">
       <div class="wrap">
         <div class="eyebrow accent hero-eyebrow">Capital &amp; Infrastructure, Connected</div>
         <h1>The capital and infrastructure <i>your business runs on.</i></h1>
         <div class="hero-row">
-          <p>Mariba Media connects South African businesses to a vetted network of specialist funding and infrastructure partners. Commercial solar. Working capital. Invoice finance. Purchase order funding. Project finance. Agricultural energy. Every connection is curated, every fee is performance-based, and every incentive is aligned to your outcome — so operations keep running, cash keeps flowing and growth keeps moving.</p>
+          <p>Mariba Media connects South African businesses to a vetted network of specialist funding and infrastructure partners. Commercial solar, working capital, invoice finance, purchase order funding, project finance, agricultural energy. Every connection is curated. Every fee is performance-based. Every incentive points to your outcome.</p>
           <div class="hero-links">
             <a class="u" href="https://funding.maribamedia.co.za" target="_blank" rel="noopener">Tell Us What You Need →</a>
             <a class="u" href="#services">Explore Services</a>
@@ -1018,7 +1082,7 @@
         <div class="section-head reveal">
           <span class="eyebrow accent">Who We Serve</span>
           <h2 class="t">Built for the sectors that keep South Africa running.</h2>
-          <p class="lede">Our partners fund and power businesses across the industries that matter most. If your operations depend on energy, cash flow or scale, we can connect you to the specialist who solves it.</p>
+          <p class="lede">Our partners fund and power businesses across the industries that matter most. If your operations depend on energy, cash flow or scale, we connect you to the specialist who solves it.</p>
         </div>
         <div class="wall reveal">
           <div class="stone"><div class="stone-top"><span class="kind">Agriculture</span><span class="num">01</span></div><h3>Agriculture</h3><p>Solar, irrigation and working capital for farms, estates and agri-processing operations.</p></div>
@@ -1039,8 +1103,8 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow accent">What We Connect You To</span>
-          <h2 class="t">Specialist turnkey funding solutions.</h2>
-          <p class="lede">Each partner in our network is a specialist in their field, holding an exclusive mandate. You deal directly with them — no middlemen, no layered costs, no diluted expertise. We make the introduction, and the performance-based fee follows the result.</p>
+          <h2 class="t">Specialist funding, direct from the source.</h2>
+          <p class="lede">Each partner in our network is a specialist with an exclusive mandate. You deal directly with them — no middlemen, no layered costs, no diluted expertise. We make the introduction. The performance-based fee follows the result.</p>
         </div>
         <div class="services-grid reveal">
           <article class="service-card"><span class="num">01</span><h3>Commercial &amp; Industrial Solar</h3><p>Reduce electricity costs without tying up capital. Full site assessment, design, installation and ongoing maintenance — with financing built in.</p><a class="link" href="https://funding.maribamedia.co.za" target="_blank" rel="noopener">Enquire →</a></article>
@@ -1059,14 +1123,14 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow accent">Aligned by Design</span>
-          <h2 class="t">Performance-based. Risk-aware. Incentives that point the same way.</h2>
-          <p class="lede">We are not a directory, a broker or a lead generator. Every introduction is curated, every fee is tied to outcome, and every risk is mapped before the connection is made.</p>
+          <h2 class="t">Performance-based. Risk-aware. Aligned.</h2>
+          <p class="lede">We are not a directory, a broker or a lead generator. Every introduction is curated. Every fee is tied to outcome. Every risk is mapped before we connect.</p>
         </div>
         <div class="advantage-grid reveal">
-          <div class="adv-card"><div class="num">01</div><h3>Performance-Based Success Fees</h3><p>Your success is the trigger for ours. Success fees are structured against completed transactions, agreed milestones and measurable outcomes — not introductions, not activity, not pipeline. If the connection does not produce a result, there is no success fee.</p></div>
-          <div class="adv-card"><div class="num">02</div><h3>Aligned Incentives</h3><p>Clients, partners and Mariba all sit on the same side of the table. Partners are compensated for delivery. We are compensated for the connection that converts. Fees are disclosed upfront, with no layered costs and no hidden margins.</p></div>
-          <div class="adv-card"><div class="num">03</div><h3>Risk, Managed Before Connection</h3><p>Risk does not disappear because a deal is introduced. It is mapped, documented and owned. Before any connection, we screen for mandate fit, capacity to execute, track record and client-first delivery.</p></div>
-          <div class="adv-card"><div class="num">04</div><h3>Curated, Not Crowded</h3><p>You are not added to a list. You are matched to the specialist whose mandate fits your requirement — one introduction, not a scattergun. Curated connections mean less noise, faster decisions and better execution.</p></div>
+          <div class="adv-card"><div class="num">01</div><h3>Performance-Based Fees</h3><p>Your success triggers ours. Fees are structured against completed transactions and agreed milestones — not introductions or activity. If the connection does not produce a result, there is no success fee.</p></div>
+          <div class="adv-card"><div class="num">02</div><h3>Aligned Incentives</h3><p>Clients, partners and Mariba sit on the same side of the table. Partners are paid for delivery. We are paid for the connection that converts. Fees are disclosed upfront — no layered costs, no hidden margins.</p></div>
+          <div class="adv-card"><div class="num">03</div><h3>Risk, Managed Before Connection</h3><p>Risk does not disappear because a deal is introduced. It is mapped, documented and owned. Before any connection, we screen for mandate fit, capacity, track record and client-first delivery.</p></div>
+          <div class="adv-card"><div class="num">04</div><h3>Curated, Not Crowded</h3><p>You are not added to a list. You are matched to the specialist whose mandate fits — one introduction, not a scattergun. Less noise, faster decisions, better execution.</p></div>
         </div>
       </div>
     </section>
@@ -1077,7 +1141,7 @@
         <div class="section-head reveal">
           <span class="eyebrow accent">The People Behind the Connections</span>
           <h2 class="t">A team built on trust, track record and direct access.</h2>
-          <p class="lede">Mariba Media is led by operators who understand what it takes to fund, build and scale businesses in South Africa. Our network is personal, our relationships are direct, and our reputation is built on results.</p>
+          <p class="lede">Mariba Media is led by operators who know what it takes to fund, build and scale businesses in South Africa. Our network is personal. Our relationships are direct. Our reputation rests on results.</p>
         </div>
         <div class="team-grid reveal">
           <div class="team-card">
@@ -1110,7 +1174,7 @@
         <div class="section-head reveal">
           <span class="eyebrow accent">Our Work &amp; Brands</span>
           <h2 class="t">A portfolio built across finance, energy, wellness and digital infrastructure.</h2>
-          <p class="lede">Mariba Media's reach extends beyond introductions. We build, operate and partner on platforms that deliver measurable outcomes — from residential solar and C&amp;I funding to U.S. emergency services and tax-advantaged employee benefits. Here is a selection of the brands and projects we have helped bring to life.</p>
+          <p class="lede">Mariba Media's reach extends beyond introductions. We build, operate and partner on platforms that deliver measurable outcomes — from residential solar and C&amp;I funding to U.S. emergency services and tax-advantaged employee benefits. Here is a selection of the brands we have helped bring to life.</p>
         </div>
         <div class="showcase-grid reveal">
 
@@ -1184,7 +1248,7 @@
         <div class="section-head reveal">
           <span class="eyebrow accent">Our Partner Network</span>
           <h2 class="t">Vetted specialists. Exclusive mandates. Direct access.</h2>
-          <p class="lede">Every partner in our network is a specialist in their field — funders, EPCs, investment banks and business development engines. We connect your requirement to the partner whose mandate fits, and we step out of the way. Here are some of the partners we work with.</p>
+          <p class="lede">Every partner in our network is a specialist — funders, EPCs, investment banks and business development engines. We connect your requirement to the partner whose mandate fits, then step out of the way. Here are some of the partners we work with.</p>
         </div>
         <div class="partner-grid reveal">
 
@@ -1296,8 +1360,8 @@
       <div class="wrap">
         <div class="section-head center reveal">
           <span class="eyebrow accent">Demand Meets Supply</span>
-          <h2 class="t">We connect the need to the specialist who can answer it.</h2>
-          <p class="lede">Most businesses do not lack ambition. They lack access — to the funder whose mandate matches their deal, the installer who can execute at their site, the structure that fits their cash flow. Mariba Media is the connective layer between demand and supply.</p>
+          <h2 class="t">We connect the need to the specialist who answers it.</h2>
+          <p class="lede">Most businesses do not lack ambition. They lack access — to the funder whose mandate fits, the installer who can execute, the structure that fits their cash flow. Mariba Media is the connective layer between demand and supply.</p>
         </div>
         <div class="connection-grid reveal">
           <div class="conn-card"><span class="label">Demand</span><h3>Your requirement, qualified.</h3><p>You tell us what you need — the energy bill, the unpaid invoices, the confirmed order, the project. We frame it as a clear demand signal: scope, timing, ticket size and the outcome required.</p></div>
@@ -1313,7 +1377,7 @@
         <div class="section-head reveal">
           <span class="eyebrow accent">The Gap We Bridge</span>
           <h2 class="t">Capital and infrastructure are not luxuries. They are the cost of staying open.</h2>
-          <p class="lede">Every business runs on something — power, cash flow, access. When one of those breaks down, operations stop. When access to capital is slow or unclear, growth stalls. We exist to close that gap.</p>
+          <p class="lede">Every business runs on something — power, cash flow, access. When one of those breaks, operations stop. When access to capital is slow or unclear, growth stalls. We close that gap.</p>
         </div>
         <div class="why-grid reveal">
           <div class="why-card"><div class="num">01</div><h3>Energy</h3><p>Rising tariffs and unreliable supply erode margins. Solar is no longer a sustainability goal. It is an operating cost decision — and the right connection makes it capex-free, fast and measurable.</p></div>
@@ -1329,7 +1393,7 @@
         <div class="section-head center reveal">
           <span class="eyebrow accent">How It Works</span>
           <h2 class="t">One conversation. The right specialist.</h2>
-          <p class="lede">You do not need to know which funder, installer or lender fits your situation. That is what we are here for. Tell us what you need. We will tell you if there is a specialist who can help — and connect you if there is.</p>
+          <p class="lede">You do not need to know which funder, installer or lender fits. Tell us what you need. We will tell you if there is a specialist who can help — and connect you if there is.</p>
         </div>
         <div class="steps reveal">
           <div class="step"><div class="num">01</div><h3>Tell Us What You Need</h3><p>Describe the need — the energy bill, the unpaid invoices, the confirmed order, the project. Share whatever standard documents you have. No obligation, no cost.</p></div>
@@ -1447,15 +1511,15 @@
       </div>
     </section>
 
-    <!-- CTA -->
+    <!-- CTA — light -->
     <section class="cta-section" id="contact">
       <div class="wrap">
         <span class="eyebrow">Start a Conversation</span>
-        <h2 class="t">Tell us what your business needs.</h2>
+        <h2 class="t">Tell us what your business <i>needs.</i></h2>
         <p>One conversation. We will tell you if there is a specialist who can help — and connect you if there is.</p>
         <div class="cta-actions">
           <a class="button-fill" href="https://funding.maribamedia.co.za" target="_blank" rel="noopener">Solar &amp; Finance Enquiry</a>
-          <a class="button-ghost" href="https://funding.maribamedia.co.za" target="_blank" rel="noopener" style="border-color:rgba(255,255,255,.25); color:#fff;">IPP Project Screening</a>
+          <a class="button-ghost" href="https://funding.maribamedia.co.za" target="_blank" rel="noopener">IPP Project Screening</a>
           <a class="button-fill" href="https://wa.me/27766473499?text=Hi%2C%20I'd%20like%20to%20speak%20to%20someone%20about%20solar%2C%20finance%20or%20funding%20for%20my%20business." target="_blank" rel="noopener" style="background:#25D366; border-color:#25D366;">WhatsApp Us</a>
         </div>
         <p class="cta-note">Solar documentation: 12 months utility bill, generator details (if applicable), site address and contact info.</p>
