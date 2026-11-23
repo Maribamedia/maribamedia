@@ -12,14 +12,16 @@
   <meta property="og:description" content="South African businesses connected directly to specialist funding and infrastructure partners. Solar, working capital, invoice finance, PO funding, project finance. Performance-based fees." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://maribamedia.co.za/" />
-  <meta property="og:image" content="https://maribamedia.co.za/og.jpg" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/Maribamedia/maribamedia/main/hdpp.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mariba Media — Capital &amp; Infrastructure, Connected" />
   <meta name="twitter:description" content="The capital and infrastructure your business runs on. Direct connections to specialist funders and infrastructure partners." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/Maribamedia/maribamedia/main/hdpp.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://www.google.com" />
+  <link rel="preconnect" href="https://raw.githubusercontent.com" />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
@@ -30,11 +32,17 @@
         "@type": "Organization",
         "name": "Mariba Media",
         "url": "https://maribamedia.co.za",
-        "logo": "https://maribamedia.co.za/logo.png",
+        "logo": "https://raw.githubusercontent.com/Maribamedia/maribamedia/main/square%20logo.jpg",
         "description": "Connects South African businesses to a network of specialist funding and infrastructure partners — commercial solar, working capital, invoice finance, purchase order funding, project finance and agricultural energy. Enquiries are passed unchanged to the mandate-holding partner; all assessment and decisions sit with the regulated specialist.",
         "telephone": "+27-76-647-3499",
         "address": { "@type": "PostalAddress", "addressCountry": "ZA" },
         "areaServed": "ZA",
+        "founder": {
+          "@type": "Person",
+          "name": "Tebogo Victor Mariba",
+          "jobTitle": "Founder & Connection Architect",
+          "image": "https://raw.githubusercontent.com/Maribamedia/maribamedia/main/hdpp.jpg"
+        },
         "sameAs": [
           "https://www.linkedin.com/in/tebogo-mariba-466960330/",
           "https://www.youtube.com/@TV-Mariba",
@@ -59,7 +67,6 @@
   </script>
 
   <style>
-    /* ---------- Tokens ---------- */
     :root {
       --paper: #faf9f5; --paper-2: #ffffff;
       --ink: #0A0F1C; --ink-2: #1E293B; --sub: #475569; --mute: #64748B;
@@ -74,7 +81,6 @@
       --mast-h: 64px; --sec-pad: 88px;
     }
 
-    /* ---------- Base ---------- */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--mast-h) + 14px); }
     body { font: 400 17px/1.55 var(--sans); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
@@ -87,11 +93,10 @@
     .skip-link { position: fixed; top: -48px; left: 16px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 6px; font-size: 14px; transition: top .2s; }
     .skip-link:focus { top: 12px; }
 
-    /* ---------- Layout ---------- */
     .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
     .wrap.narrow { max-width: var(--max-narrow); }
     section { padding: var(--sec-pad) 0; }
-    main > * + * { border-top: 1px solid var(--rule); }   /* one clean separator between every block */
+    main > * + * { border-top: 1px solid var(--rule); }
     .band { background: var(--paper-2); }
     .pad-lg { padding: 104px 0; }
     .section-head { max-width: 760px; margin-bottom: 48px; }
@@ -100,7 +105,6 @@
     h2.t i { font-style: italic; color: var(--blue); }
     .lede { font-size: 18px; line-height: 1.6; color: var(--ink-2); max-width: 56ch; }
 
-    /* ---------- Type helpers ---------- */
     .eyebrow, .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--sub); }
     .eyebrow.accent, .kicker { color: var(--blue); }
     .kicker { font-size: 10px; letter-spacing: .12em; }
@@ -109,7 +113,6 @@
     .text-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--blue); transition: gap .2s, color .2s; }
     .text-link:hover { gap: 10px; color: var(--navy); }
 
-    /* ---------- Buttons (one base, four variants) ---------- */
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: .85rem 1.5rem; border: 1px solid var(--rule); border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; white-space: nowrap; transition: background .2s, border-color .2s, color .2s; }
     .btn-fill { background: var(--navy); border-color: var(--navy); color: #fff; }
     .btn-fill:hover { background: var(--blue); border-color: var(--blue); }
@@ -119,7 +122,6 @@
     .btn-wa { background: var(--wa); border-color: var(--wa); color: #fff; }
     .btn-wa:hover { background: var(--wa-dark); border-color: var(--wa-dark); }
 
-    /* ---------- Scroll progress ---------- */
     .progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 80; pointer-events: none; }
     .progress i { display: block; height: 100%; background: linear-gradient(90deg, var(--navy), var(--blue)); transform: scaleX(0); transform-origin: 0 50%; }
     @supports (animation-timeline: scroll()) {
@@ -127,7 +129,6 @@
       @keyframes progress { to { transform: scaleX(1); } }
     }
 
-    /* ---------- Masthead: brand left · nav center · actions right ---------- */
     .mast { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--rule); background: rgba(250,249,245,.92); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); }
     .mast .wrap { display: flex; align-items: center; gap: 20px; height: var(--mast-h); }
     .brand { display: inline-flex; align-items: baseline; font-weight: 600; font-size: 17px; letter-spacing: -.02em; flex-shrink: 0; }
@@ -142,7 +143,6 @@
     .mnav a:hover { color: var(--blue); }
     .mnav .btn { width: 100%; margin-top: 14px; border-bottom: 0; }
 
-    /* ---------- Hero ---------- */
     .hero { position: relative; overflow: hidden; padding: 96px 0 0; background: linear-gradient(180deg, #FFFFFF 0%, var(--paper) 62%, #F1F4FA 100%); }
     .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 82% 8%, rgba(37,99,235,.13), transparent 42%), radial-gradient(circle at 8% 88%, rgba(37,99,235,.08), transparent 46%); animation: heroGlow 16s ease-in-out infinite alternate; }
     .hero .wrap { position: relative; z-index: 1; }
@@ -162,7 +162,6 @@
     .fig { font-weight: 600; font-size: 38px; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
     .cap { font-size: 13px; color: var(--sub); line-height: 1.4; }
 
-    /* ---------- One grid + one cell, used everywhere ---------- */
     .grid { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
     .g2 { grid-template-columns: repeat(2, 1fr); }
     .g3 { grid-template-columns: repeat(3, 1fr); }
@@ -186,18 +185,82 @@
     .cell-cta .kicker { color: #BFDBFE; }
     .cell-cta .text-link, .cell-cta .text-link:hover { color: #fff; }
 
-    /* ---------- Team / logos ---------- */
+    /* ---------- Team / avatars with images ---------- */
     .cell-lg { padding: 38px 34px 42px; }
-    .avatar-lg { width: 76px; height: 76px; border-radius: 999px; background: linear-gradient(135deg, var(--navy), var(--blue)); color: #fff; display: grid; place-items: center; font-family: var(--mono); font-size: 19px; letter-spacing: .05em; margin-bottom: 20px; }
+    .avatar-lg {
+      position: relative;
+      width: 96px; height: 96px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      display: grid; place-items: center;
+      font-family: var(--mono);
+      font-size: 22px;
+      letter-spacing: .05em;
+      margin-bottom: 20px;
+      overflow: hidden;
+      border: 3px solid var(--paper-2);
+      box-shadow: 0 0 0 1px var(--rule);
+      flex-shrink: 0;
+    }
+    .avatar-lg span { position: relative; z-index: 0; }
+    .avatar-lg img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      background: var(--paper);
+    }
     .team-card h3 { font-size: 29px; }
     .role { font-size: 14px; color: var(--blue); font-weight: 500; margin-bottom: 14px; }
     .team-card p { margin-bottom: 20px; }
     .social-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
     .social-links a { color: var(--sub); transition: color .15s; }
     .social-links a:hover { color: var(--blue); }
-    .logo-thumb { position: relative; width: 52px; height: 52px; border-radius: 12px; background: var(--paper); border: 1px solid var(--rule); display: grid; place-items: center; margin-bottom: 18px; overflow: hidden; flex-shrink: 0; }
-    .logo-thumb img { width: 32px; height: 32px; object-fit: contain; }
-    .logo-thumb.is-fallback::after { content: attr(data-fallback); font-weight: 600; font-size: 12px; color: var(--blue); letter-spacing: .04em; text-transform: uppercase; text-align: center; line-height: 1; padding: 4px; }
+
+    /* ---------- Logo thumbs with image fallback ---------- */
+    .logo-thumb {
+      position: relative;
+      width: 56px; height: 56px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #fff, var(--blue-tint));
+      border: 1px solid var(--rule);
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      overflow: hidden;
+      flex-shrink: 0;
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 12px;
+      color: var(--blue);
+      letter-spacing: .02em;
+      text-align: center;
+      line-height: 1;
+      padding: 4px;
+      text-transform: uppercase;
+    }
+    .logo-thumb::before {
+      content: "";
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 30% 25%, rgba(37,99,235,.10), transparent 65%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .logo-thumb img {
+      position: absolute;
+      inset: 10px;
+      width: 36px;
+      height: 36px;
+      object-fit: contain;
+      background: transparent;
+      border-radius: 4px;
+      opacity: 0;
+      transition: opacity .25s ease;
+      z-index: 1;
+    }
+    .logo-thumb img.is-loaded { opacity: 1; }
+    .logo-thumb.is-empty img { display: none; }
 
     /* ---------- Testimonials ---------- */
     .stars { color: #F59E0B; font-size: 14px; letter-spacing: 2px; margin-bottom: 14px; }
@@ -222,8 +285,28 @@
     .channel-tag { position: absolute; bottom: 12px; left: 12px; right: 12px; display: flex; align-items: center; justify-content: space-between; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
     .yt-logo { display: flex; align-items: center; gap: 6px; font-family: var(--sans); font-weight: 600; font-size: 13px; letter-spacing: -.01em; }
     .yt-logo::before { content: ""; width: 22px; height: 15px; background: #FF0000; border-radius: 3px; }
+
     .profile-card { display: flex; align-items: center; gap: 16px; padding: 18px; border-radius: 10px; border: 1px solid var(--rule); background: var(--paper); }
-    .pc-avatar { width: 52px; height: 52px; border-radius: 999px; display: grid; place-items: center; font-family: var(--mono); font-size: 15px; font-weight: 500; color: #fff; flex-shrink: 0; }
+    .pc-avatar {
+      position: relative;
+      width: 52px; height: 52px;
+      border-radius: 999px;
+      overflow: hidden;
+      display: grid; place-items: center;
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 500;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .pc-avatar span { position: relative; z-index: 0; }
+    .pc-avatar img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      background: var(--paper);
+    }
     .linkedin .pc-avatar { background: #0A66C2; }
     .facebook .pc-avatar { background: #1877F2; }
     .pc-info { flex: 1; min-width: 0; }
@@ -237,7 +320,6 @@
     .fc-btn { align-self: flex-start; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; padding: .55rem 1rem; border-radius: 999px; background: #fff; color: var(--navy); margin-top: 4px; transition: background .2s; }
     .fc-btn:hover { background: var(--blue-soft); }
 
-    /* ---------- FAQ: native <details>, zero JS ---------- */
     .faq-list { max-width: 780px; }
     .faq { border-bottom: 1px solid var(--rule); }
     .faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 21px 0; font-size: 17px; font-weight: 500; cursor: pointer; list-style: none; transition: color .15s; }
@@ -250,7 +332,6 @@
     .faq-a p { font-size: 15px; line-height: 1.7; color: var(--sub); }
     .faq-a a { color: var(--blue); font-weight: 600; }
 
-    /* ---------- CTA ---------- */
     .cta-section { background: linear-gradient(180deg, var(--paper-2), var(--blue-tint)); text-align: center; }
     .cta-section .eyebrow { color: var(--blue); display: block; margin-bottom: 18px; }
     .cta-section h2 { margin-bottom: 16px; }
@@ -258,7 +339,6 @@
     .cta-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
     .cta-note { margin: 26px auto 0; max-width: 62ch; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; color: var(--mute); line-height: 1.7; }
 
-    /* ---------- Footer ---------- */
     .footer { background: var(--paper-2); border-top: 1px solid var(--rule); padding: 52px 0 32px; }
     .footer-top { display: flex; flex-direction: column; gap: 18px; margin-bottom: 36px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; }
@@ -270,18 +350,15 @@
     .legal p { margin-bottom: 12px; }
     .legal a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
 
-    /* ---------- Floating WhatsApp + sticky mobile CTA ---------- */
     .whatsapp { position: fixed; right: 24px; bottom: 24px; z-index: 55; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 999px; background: var(--wa); box-shadow: 0 6px 20px rgba(37,211,102,.3); transition: transform .2s, box-shadow .2s; }
     .whatsapp:hover { transform: scale(1.06); box-shadow: 0 10px 28px rgba(37,211,102,.4); }
     .whatsapp svg { width: 24px; height: 24px; fill: #fff; }
     .sticky-cta { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; padding: 10px 14px; background: rgba(250,249,245,.96); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--rule); }
     .sticky-cta .btn { width: 100%; }
 
-    /* ---------- Reveal ---------- */
     html.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
     html.js .reveal.in-view { opacity: 1; transform: translateY(0); }
 
-    /* ---------- Responsive ---------- */
     @media (max-width: 1080px) {
       .mast-nav { display: none; }
       .mast-actions { margin-left: auto; }
@@ -334,7 +411,6 @@
   <a class="skip-link" href="#top">Skip to content</a>
   <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
 
-  <!-- ============ Masthead ============ -->
   <header class="mast">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Mariba Media home">MARIBA<em>·</em>MEDIA</a>
@@ -366,7 +442,6 @@
 
   <main id="top">
 
-    <!-- ============ Hero ============ -->
     <section class="hero">
       <div class="wrap">
         <span class="eyebrow accent fade">Capital &amp; Infrastructure, Connected</span>
@@ -385,7 +460,6 @@
       </div>
     </section>
 
-    <!-- ============ Markets ============ -->
     <section id="markets">
       <div class="wrap">
         <div class="section-head reveal">
@@ -407,7 +481,6 @@
       </div>
     </section>
 
-    <!-- ============ Services ============ -->
     <section class="band" id="services">
       <div class="wrap">
         <div class="section-head reveal">
@@ -428,7 +501,6 @@
       </div>
     </section>
 
-    <!-- ============ Advantage ============ -->
     <section id="advantage">
       <div class="wrap">
         <div class="section-head reveal">
@@ -445,7 +517,6 @@
       </div>
     </section>
 
-    <!-- ============ Team ============ -->
     <section class="band" id="team">
       <div class="wrap">
         <div class="section-head reveal">
@@ -455,8 +526,11 @@
         </div>
         <div class="grid g2 reveal">
           <div class="cell cell-lg team-card">
-            <div class="avatar-lg" aria-hidden="true">TM</div>
-            <h3>Tebogo Mariba</h3>
+            <div class="avatar-lg" aria-hidden="true">
+              <span>TM</span>
+              <img src="https://raw.githubusercontent.com/Maribamedia/maribamedia/main/hdpp.jpg" alt="Tebogo Victor Mariba, Founder of Mariba Media" width="96" height="96" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+            </div>
+            <h3>Tebogo Victor Mariba</h3>
             <div class="role">Founder &amp; Connection Architect</div>
             <p class="grow">Tebogo founded Mariba Media to close the gap between businesses that need capital or infrastructure and the specialists who can deliver it. With a background spanning media, enterprise training and commercial finance, he maintains every partner relationship personally — so each enquiry reaches the specialist who holds the mandate for it, directly.</p>
             <div class="social-links">
@@ -466,7 +540,10 @@
             </div>
           </div>
           <div class="cell cell-lg team-card">
-            <div class="avatar-lg" aria-hidden="true">MM</div>
+            <div class="avatar-lg" aria-hidden="true">
+              <span>MM</span>
+              <img src="https://raw.githubusercontent.com/Maribamedia/maribamedia/main/square%20logo.jpg" alt="Mariba Media Network" width="96" height="96" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+            </div>
             <h3>Mariba Media Network</h3>
             <div class="role">Specialist Partners &amp; Advisors</div>
             <p class="grow">Behind every connection is a network of specialist partners — funders, EPCs, legal advisors, compliance officers and technical consultants. Each partner holds an exclusive mandate in their field and is responsible for their own licensing, due diligence and delivery. We do not name them publicly; your requirement is routed to the partner with the exact mandate to solve it.</p>
@@ -478,7 +555,6 @@
       </div>
     </section>
 
-    <!-- ============ Showcase ============ -->
     <section id="showcase">
       <div class="wrap">
         <div class="section-head reveal">
@@ -488,42 +564,42 @@
         </div>
         <div class="grid g3 reveal">
           <div class="cell">
-            <div class="logo-thumb" data-fallback="SC"><img src="https://www.google.com/s2/favicons?domain=solar.maribamedia.co.za&sz=128" alt="Solar Connector logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">SC<img data-domain="solar.maribamedia.co.za" alt="Solar Connector logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <span class="kicker">Energy · Residential</span>
             <h3>Solar Connector — Residential</h3>
             <p class="grow">Bespoke residential energy-as-a-service. Design, installation, funding and ongoing care for South African homeowners. 100% bespoke, nationwide coverage, 25-year warranty backing.</p>
             <a class="text-link" href="https://solar.maribamedia.co.za" target="_blank" rel="noopener">Visit Solar Connector →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="C&amp;I"><img src="https://www.google.com/s2/favicons?domain=commercial.maribamedia.co.za&sz=128" alt="Solar Connector C&amp;I logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">C&amp;I<img data-domain="commercial.maribamedia.co.za" alt="Solar Connector C&amp;I logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <span class="kicker">Energy · Commercial</span>
             <h3>Solar Connector — Commercial &amp; Industrial</h3>
             <p class="grow">Bespoke capital for C&amp;I solar EPCs. PPA structuring, asset finance, EPC compliance and blended capital for projects across South Africa. R2B+ funding pipeline.</p>
             <a class="text-link" href="https://commercial.maribamedia.co.za" target="_blank" rel="noopener">Visit Solar Connector C&amp;I →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="HC"><img src="https://www.google.com/s2/favicons?domain=homeconnector.us&sz=128" alt="HomeConnector logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">HC<img data-domain="homeconnector.us" alt="HomeConnector logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <span class="kicker">Routing · Home Services</span>
             <h3>HomeConnector® — Routing Layer</h3>
             <p class="grow">The two-way routing layer for the U.S. home services industry. Demand to opportunity. Supply to revenue pipelines. Routed until fulfillment, across nine home services verticals.</p>
             <a class="text-link" href="https://homeconnector.us" target="_blank" rel="noopener">Visit HomeConnector →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="LSB"><img src="https://www.google.com/s2/favicons?domain=finalexpense.lonestarbenefitstrust.com&sz=128" alt="Lone Star Benefits logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">LSB<img data-domain="finalexpense.lonestarbenefitstrust.com" alt="Lone Star Benefits logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <span class="kicker">Insurance · U.S.</span>
             <h3>Lone Star Benefits — Final Expense</h3>
             <p class="grow">Simplified-issue whole life final expense coverage for U.S. families. No medical exam, guaranteed acceptance options, benefits paid directly to beneficiaries. Coverage up to $25,000.</p>
             <a class="text-link" href="https://finalexpense.lonestarbenefitstrust.com" target="_blank" rel="noopener">Visit Lone Star Benefits →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="OWW"><img src="https://www.google.com/s2/favicons?domain=oklahomawellnessworks.org&sz=128" alt="Oklahoma Wellness Works logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">OWW<img data-domain="oklahomawellnessworks.org" alt="Oklahoma Wellness Works logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <span class="kicker">Wellness · U.S.</span>
             <h3>Oklahoma Wellness Works</h3>
             <p class="grow">Wellness that works for Oklahoma employers, employees and students. SIMRP plans, Remedy DPC, Octi Health AI billing and scholarship funding — lowering taxes while improving care.</p>
             <a class="text-link" href="https://oklahomawellnessworks.org" target="_blank" rel="noopener">Visit Oklahoma Wellness Works →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="TSB"><img src="https://www.google.com/s2/favicons?domain=thesuitebenefits.com&sz=128" alt="The Suite Benefits logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">TSB<img data-domain="thesuitebenefits.com" alt="The Suite Benefits logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <span class="kicker">Benefits · U.S.</span>
             <h3>The Suite Benefits</h3>
             <p class="grow">IRC §105 compliant tax strategies for U.S. employers. Turn payroll taxes into employee wellness with Purple and Blue Plans — FICA savings, better care, net-positive ROI.</p>
@@ -533,7 +609,6 @@
       </div>
     </section>
 
-    <!-- ============ Partners ============ -->
     <section class="band" id="partners">
       <div class="wrap">
         <div class="section-head reveal">
@@ -543,67 +618,67 @@
         </div>
         <div class="grid g3 reveal">
           <div class="cell">
-            <div class="logo-thumb" data-fallback="AAA"><img src="https://www.google.com/s2/favicons?domain=aaaconsortium.co.za&sz=128" alt="AAA Consortium logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">AAA<img data-domain="aaaconsortium.co.za" alt="AAA Consortium logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>AAA Consortium</h3>
             <p class="grow">Funding for suppliers to government and business. Purchase order funding from R250,000 to R10 million. Your credit score is not the deciding factor.</p>
             <a class="text-link" href="https://aaaconsortium.co.za/" target="_blank" rel="noopener">aaaconsortium.co.za →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="AFG"><img src="https://www.google.com/s2/favicons?domain=afg.africa&sz=128" alt="Alternative Finance Group logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">AFG<img data-domain="afg.africa" alt="Alternative Finance Group logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Alternative Finance Group (AFG)</h3>
             <p class="grow">Flexible business funding with custom deal structuring. 1,295+ businesses supported and R2.3 billion+ funded. No hidden costs, client-first approach.</p>
             <a class="text-link" href="https://afg.africa/" target="_blank" rel="noopener">afg.africa →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="SF"><img src="https://www.google.com/s2/favicons?domain=sourcefin.co.za&sz=128" alt="Sourcefin logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">SF<img data-domain="sourcefin.co.za" alt="Sourcefin logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Sourcefin</h3>
             <p class="grow">Trusted SMME funding partner. Purchase order, invoice and tender funding. R3 billion+ deployed to 2,000+ SMMEs. Term sheets in 24–48 hours.</p>
             <a class="text-link" href="https://www.sourcefin.co.za/" target="_blank" rel="noopener">sourcefin.co.za →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="BLC"><img src="https://www.google.com/s2/favicons?domain=biglinkconsulting.co.za&sz=128" alt="Big Link Consulting logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">BLC<img data-domain="biglinkconsulting.co.za" alt="Big Link Consulting logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Big Link Consulting</h3>
             <p class="grow">Structured business development for B2B teams. Consistent deal flow, direct connections and pipeline generation across sectors.</p>
             <a class="text-link" href="https://biglinkconsulting.co.za/" target="_blank" rel="noopener">biglinkconsulting.co.za →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="PF"><img src="https://www.google.com/s2/favicons?domain=pollenfinance.co.za&sz=128" alt="Pollen Finance logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">PF<img data-domain="pollenfinance.co.za" alt="Pollen Finance logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Pollen Finance</h3>
             <p class="grow">Funding business opportunities since 2015. Stock, equipment, contracts and cash flow funding. Decisions made by people, transparent agreements.</p>
             <a class="text-link" href="https://www.pollenfinance.co.za/" target="_blank" rel="noopener">pollenfinance.co.za →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="NCP"><img src="https://www.google.com/s2/favicons?domain=novacapitalpartners.com&sz=128" alt="Nova Capital Partners logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">NCP<img data-domain="novacapitalpartners.com" alt="Nova Capital Partners logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Nova Capital Partners</h3>
             <p class="grow">Pan-African investment bank. Offices in Johannesburg and Nairobi. Debt and equity capital formation, M&amp;A advisory and corporate finance across Africa.</p>
             <a class="text-link" href="http://www.novacapitalpartners.com/africa.html" target="_blank" rel="noopener">novacapitalpartners.com →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="BR"><img src="https://www.google.com/s2/favicons?domain=bridgement.com&sz=128" alt="Bridgement logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">BR<img data-domain="bridgement.com" alt="Bridgement logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Bridgement</h3>
             <p class="grow">Business funding, simplified. Business loans, lines of credit and invoice finance. Apply in 2 minutes, approval in hours, funds within 24 hours.</p>
             <a class="text-link" href="https://www.bridgement.com/" target="_blank" rel="noopener">bridgement.com →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="KZ"><img src="https://www.google.com/s2/favicons?domain=katzenbar.co.uk&sz=128" alt="Katzenbar logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">KZ<img data-domain="katzenbar.co.uk" alt="Katzenbar logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Katzenbar Limited</h3>
             <p class="grow">International funding and business solutions. Equity investors, loan funding, trade finance, SBLCs and monetisation — from US$50k to US$200m+.</p>
             <a class="text-link" href="https://katzenbar.co.uk/" target="_blank" rel="noopener">katzenbar.co.uk →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="UHS"><img src="https://www.google.com/s2/favicons?domain=urbanholdingssolar.co.za&sz=128" alt="Urban Holdings Solar logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">UHS<img data-domain="urbanholdingssolar.co.za" alt="Urban Holdings Solar logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Urban Holdings Solar</h3>
             <p class="grow">Commercial, residential and agricultural solar solutions. Save up to 70% on energy costs. Fully funded, risk-free solar in partnership with Jaltech.</p>
             <a class="text-link" href="https://urbanholdingssolar.co.za/" target="_blank" rel="noopener">urbanholdingssolar.co.za →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="JT"><img src="https://www.google.com/s2/favicons?domain=jaltech.co.za&sz=128" alt="Jaltech logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">JT<img data-domain="jaltech.co.za" alt="Jaltech logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Jaltech</h3>
             <p class="grow">Alternative investment specialists. Funded over 250 solar systems and R2 billion+ in Section 12B solar investments. Transparent, regulated alternative investments.</p>
             <a class="text-link" href="https://jaltech.co.za/" target="_blank" rel="noopener">jaltech.co.za →</a>
           </div>
           <div class="cell">
-            <div class="logo-thumb" data-fallback="DS"><img src="https://www.google.com/s2/favicons?domain=dragonsolar.co.za&sz=128" alt="Dragon Solar logo" width="32" height="32" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
+            <div class="logo-thumb">DS<img data-domain="dragonsolar.co.za" alt="Dragon Solar logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></div>
             <h3>Dragon Solar</h3>
             <p class="grow">Residential energy-as-a-service. Bespoke solar infrastructure designed for how you live. Design, installation, funding and ongoing care.</p>
             <a class="text-link" href="https://dragonsolar.co.za/" target="_blank" rel="noopener">dragonsolar.co.za →</a>
@@ -618,7 +693,6 @@
       </div>
     </section>
 
-    <!-- ============ Connection ============ -->
     <section id="connection">
       <div class="wrap">
         <div class="section-head reveal">
@@ -634,7 +708,6 @@
       </div>
     </section>
 
-    <!-- ============ Why it matters ============ -->
     <section id="why">
       <div class="wrap">
         <div class="section-head reveal">
@@ -650,7 +723,6 @@
       </div>
     </section>
 
-    <!-- ============ Process ============ -->
     <section class="band" id="process">
       <div class="wrap">
         <div class="section-head reveal">
@@ -666,7 +738,6 @@
       </div>
     </section>
 
-    <!-- ============ Testimonials ============ -->
     <section id="stories">
       <div class="wrap">
         <div class="section-head reveal">
@@ -693,7 +764,6 @@
       </div>
     </section>
 
-    <!-- ============ Social & video ============ -->
     <section class="band" id="social">
       <div class="wrap">
         <div class="section-head reveal">
@@ -714,11 +784,14 @@
           </div>
           <div class="embed">
             <span class="kicker">LinkedIn</span>
-            <h4>Tebogo Mariba</h4>
+            <h4>Tebogo Victor Mariba</h4>
             <p>Founder &amp; Connection Architect, Mariba Media. Follow for insights on capital, infrastructure and direct connections across South Africa.</p>
             <div class="profile-card linkedin">
-              <div class="pc-avatar" aria-hidden="true">TM</div>
-              <div class="pc-info"><div class="pc-name">Tebogo Mariba</div><div class="pc-role">Founder · Mariba Media</div></div>
+              <div class="pc-avatar" aria-hidden="true">
+                <span>TM</span>
+                <img src="https://raw.githubusercontent.com/Maribamedia/maribamedia/main/hdpp.jpg" alt="Tebogo Victor Mariba" width="52" height="52" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+              </div>
+              <div class="pc-info"><div class="pc-name">Tebogo Victor Mariba</div><div class="pc-role">Founder · Mariba Media</div></div>
               <a class="pc-link" href="https://www.linkedin.com/in/tebogo-mariba-466960330/" target="_blank" rel="noopener">Connect</a>
             </div>
             <a class="btn btn-fill" href="https://www.linkedin.com/in/tebogo-mariba-466960330/" target="_blank" rel="noopener">View LinkedIn Profile →</a>
@@ -728,7 +801,10 @@
             <h4>Tebogo Tatpurusha Mariba</h4>
             <p>Behind-the-scenes updates, partner news and direct engagement. Follow the journey on Facebook.</p>
             <div class="profile-card facebook">
-              <div class="pc-avatar" aria-hidden="true">TM</div>
+              <div class="pc-avatar" aria-hidden="true">
+                <span>TM</span>
+                <img src="https://raw.githubusercontent.com/Maribamedia/maribamedia/main/hdpp.jpg" alt="Tebogo Victor Mariba" width="52" height="52" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+              </div>
               <div class="pc-info"><div class="pc-name">Tebogo Tatpurusha Mariba</div><div class="pc-role">Facebook Page</div></div>
               <a class="pc-link" href="https://web.facebook.com/tebogo.tatpurusha/" target="_blank" rel="noopener">Follow</a>
             </div>
@@ -748,7 +824,6 @@
       </div>
     </section>
 
-    <!-- ============ FAQ ============ -->
     <section id="faq">
       <div class="wrap narrow">
         <div class="section-head reveal">
@@ -792,7 +867,6 @@
       </div>
     </section>
 
-    <!-- ============ CTA ============ -->
     <section class="cta-section pad-lg" id="contact">
       <div class="wrap">
         <span class="eyebrow">Start a Conversation</span>
@@ -808,7 +882,6 @@
     </section>
   </main>
 
-  <!-- ============ Footer ============ -->
   <footer class="footer">
     <div class="wrap">
       <div class="footer-top">
@@ -835,12 +908,10 @@
     </div>
   </footer>
 
-  <!-- Sticky mobile CTA -->
   <div class="sticky-cta">
     <a class="btn btn-fill" href="https://funding.maribamedia.co.za" target="_blank" rel="noopener">Tell Us What You Need</a>
   </div>
 
-  <!-- WhatsApp -->
   <a class="whatsapp" href="https://wa.me/27766473499?text=Hi%2C%20I%27d%20like%20to%20speak%20to%20someone%20about%20solar%2C%20finance%20or%20funding%20for%20my%20business." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.062c-3.411 0-6.188 2.777-6.188 6.189 0 1.21.377 2.336 1.019 3.273l-.656 2.393 2.45-.64c.905.515 1.95.815 3.064.815 3.411 0 6.188-2.777 6.188-6.189 0-3.412-2.777-6.189-6.188-6.189zM15.523 14.854c-.216.608-1.246 1.107-1.712 1.147-.466.04-1.045.205-3.045-.63-2.001-.837-3.214-2.883-3.314-3.018-.1-.135-.853-1.134-.853-2.162 0-1.028.535-1.534.724-1.737.189-.203.411-.253.548-.253.136 0 .273 0 .393.006.126.006.297-.047.466.36.17.406.58 1.414.631 1.516.051.101.085.22.017.356-.068.135-.102.22-.203.339-.101.118-.213.265-.304.356-.101.101-.203.21-.085.412.119.202.527.871 1.131 1.408.777.691 1.43.906 1.633 1.008.203.101.321.085.44-.051.118-.135.514-.601.65-.806.135-.203.271-.169.456-.101.186.068 1.177.555 1.38.657.203.101.339.152.389.237.05.084.05.49-.166 1.098z"/></svg>
   </a>
@@ -850,7 +921,45 @@
       'use strict';
       var d = document;
 
-      /* Mobile menu */
+      /* ---------- Logo / favicon fallback chain ----------
+         Each .logo-thumb has initials as text + an <img data-domain="...">.
+         We try: Clearbit → DuckDuckGo → Google → direct /favicon.ico
+         If all fail: image is removed, initials stay visible.
+      */
+      var LOGO_SOURCES = [
+        function (dom) { return 'https://logo.clearbit.com/' + dom; },
+        function (dom) { return 'https://icons.duckduckgo.com/ip3/' + dom + '.ico'; },
+        function (dom) { return 'https://www.google.com/s2/favicons?domain=' + dom + '&sz=128'; },
+        function (dom) { return 'https://' + dom + '/favicon.ico'; }
+      ];
+
+      function setupLogo(img) {
+        var domain = img.getAttribute('data-domain');
+        if (!domain) return;
+        var idx = 0;
+        var parent = img.parentElement;
+
+        function tryNext() {
+          if (idx >= LOGO_SOURCES.length) {
+            if (parent) parent.classList.add('is-empty');
+            img.remove();
+            return;
+          }
+          img.src = LOGO_SOURCES[idx++](domain);
+        }
+
+        img.addEventListener('load', function () {
+          if (img.naturalWidth && img.naturalWidth <= 2) { tryNext(); return; }
+          img.classList.add('is-loaded');
+        });
+        img.addEventListener('error', tryNext);
+
+        tryNext();
+      }
+
+      d.querySelectorAll('.logo-thumb img[data-domain]').forEach(setupLogo);
+
+      /* ---------- Mobile menu ---------- */
       var toggle = d.querySelector('.menu-toggle');
       var panel = d.getElementById('mobile-menu');
       function setMenu(open) {
@@ -867,7 +976,7 @@
         });
       }
 
-      /* Reveal on scroll */
+      /* ---------- Reveal on scroll ---------- */
       var revealEls = d.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (entries) {
@@ -880,7 +989,7 @@
         revealEls.forEach(function (el) { el.classList.add('in-view'); });
       }
 
-      /* Scroll progress: CSS scroll-timeline where supported, rAF fallback elsewhere */
+      /* ---------- Scroll progress ---------- */
       var bar = d.getElementById('progressBar');
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (bar && !reduce && !(window.CSS && CSS.supports('animation-timeline: scroll()'))) {
@@ -896,11 +1005,10 @@
         update();
       }
 
-      /* Brand logo fallbacks (error events don't bubble — listen in capture phase) */
+      /* ---------- Avatars: if image fails, remove so initials show ---------- */
       d.addEventListener('error', function (e) {
         var img = e.target;
-        if (img && img.tagName === 'IMG' && img.closest('.logo-thumb')) {
-          img.parentElement.classList.add('is-fallback');
+        if (img && img.tagName === 'IMG' && (img.closest('.avatar-lg') || img.closest('.pc-avatar'))) {
           img.remove();
         }
       }, true);
